@@ -1,4 +1,4 @@
-### Migration guide (2.1.0 -> 3.0.0)
+### 2.1.0 -> 3.0.0
 1. Append the following to your proguard file:
 ```
 # JSR 305 annotations are for embedding nullability information.
